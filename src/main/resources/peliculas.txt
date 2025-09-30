@@ -1,0 +1,10 @@
+Titanic;James Cameron;195
+El Padrino;Francis Ford Coppola;175
+Interestelar;Christopher Nolan;169
+La La Land;Damien Chazelle;128
+Parásitos;Bong Joon-ho;132
+Forrest Gump;Robert Zemeckis;142
+Gladiador;Ridley Scott;155
+Amélie;Jean-Pierre Jeunet;122
+Matrix;Lana Wachowski;136
+Toy Story;John Lasseter;81
